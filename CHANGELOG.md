@@ -6,6 +6,8 @@ All notable changes to aiw are listed here. The format follows
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-11-29
+
 ### Added
 
 - Perplexity: aiw reads the data export (Settings → Account → Data export, a `user_data_export_*.zip`
@@ -44,7 +46,8 @@ First public release.
 - Web results print the command that opens them on your platform: `open`, `xdg-open` or `start`.
 - Runs entirely locally, with no network requests.
 
-[Unreleased]: https://github.com/navjeetc/aiw/compare/v0.2.0...HEAD
+[Unreleased]: https://github.com/navjeetc/aiw/compare/v0.3.0...HEAD
+[0.3.0]: https://github.com/navjeetc/aiw/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/navjeetc/aiw/compare/v0.1.1...v0.2.0
 [0.1.1]: https://github.com/navjeetc/aiw/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/navjeetc/aiw/releases/tag/v0.1.0
